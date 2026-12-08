@@ -177,6 +177,7 @@ Pick a vector db - [GUIDE](https://benchmark.vectorview.ai/vectordbs.html)
 * **[Neo4j](https://neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/vector-indexes/)**: Graph database management system.
 * **[Redis Stack](https://redis.io/docs/latest/develop/interact/search-and-query/)**: An in-memory data structure store used as a database, cache, and message broker.
 * **[SurrealDB](https://github.com/surrealdb/surrealdb)**: A scalable multi-model database optimized for time-series data.
+* **[SpecStream](https://specstream.ai)**: Live web search and page extraction API for AI agents ($1/1,000 fast searches, $0.80/1,000 pages) plus hosted MCP server and Google Custom Search compatible route.
 
 
 
