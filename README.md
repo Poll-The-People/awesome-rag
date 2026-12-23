@@ -630,6 +630,7 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 * **[jxzhangjhu / Awesome‑LLM‑RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG)**
 * **[SJTU‑DMTai / awesome‑rag](https://github.com/SJTU-DMTai/awesome-rag)**
 * **[lucifertrj / Awesome‑RAG](https://github.com/lucifertrj/Awesome-RAG)**
+* **[aisearch.sh](https://aisearch.sh/)** - Curated directory of AI search engines, web-search APIs for agents, and RAG search and retrieval engines
 
 
 
