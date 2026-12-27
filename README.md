@@ -97,6 +97,8 @@ CustomGPT.ai, no-code platform for building enterprise-grade RAG applications. C
 * **[Ragna](https://github.com/Quansight/ragna)** — RAG orchestration framework
 * **[SimplyRetrieve](https://github.com/RCGAI/SimplyRetrieve)** - Lightweight chat AI platform featuring custom knowledge.
 
+- **[Advanced Hybrid RAG](https://github.com/ShashankS1011/advanced-hybrid-rag)** - Hybrid BM25 and vector retrieval with reranking, page level citations, Streamlit and FastAPI
+
 ## Embedding Models & Libraries
 
 * **[OpenAI text‑embedding‑3](https://platform.openai.com/docs/guides/embeddings)**
