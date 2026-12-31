@@ -412,6 +412,7 @@ More here: [All RAG Reranking (GitHub)](https://github.com/NirDiamant/RAG_Techni
 * **[in-Of-Verification Reduces Hallucination in LLMs](https://cobusgreyling.medium.com/chain-of-verification-reduces-hallucination-in-llms-20af5ea67672)**
 * **[How to Detect Hallucinations in LLMs](https://towardsdatascience.com/real-time-llm-hallucination-detection-9a68bb292698)**
 * **[Measuring Hallucinations in RAG Systems](https://vectara.com/measuring-hallucinations-in-rag-systems/)**
+* **[Document grounding case set](https://github.com/neomundi-io/neomundi-use-cases/tree/main/evidence/cohere-document-grounding)** - Pairs synthetic policy questions with case-level results to show when a citation supports a different amount from the answer.
 
 
 ## Security and Privacy Considerations
